@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+        <ul class="sidebar" id="side">
+            <li><a href=""><img src="img/logo1.png" alt="" class="img"></a></li>
+            <li onclick="hideSidbar()" class="button1"><a href="#"><i class='fas fa-chevron-circle-right'></i></a></li>
+            <li><a href="#home"><i class='fas fa-home'></i>Home</a></li>
+            <li><a href="#about_me"><i class='fas fa-fingerprint'></i>About Me</a></li>
+            <li><a href="#my_projects"><i class='fas fa-folder-open'></i>My Projects</a></li>
+            <li><a href="#contact_me"><i class='fas fa-phone-volume'></i>Contact</a></li>
+        </ul>
+        <ul class="link" id="side">
+            <li><a href=""><img src="img/logo1.png" alt="" class="img"></a></li>
+            <li class="hideOnMobile"><a href="#home"><i class='fas fa-home'></i>Home</a></li>
+            <li class="hideOnMobile"><a href="#about_me"><i class='fas fa-fingerprint'></i>About Me</a></li>
+            <li class="hideOnMobile"><a href="#my_projects"><i class='fas fa-folder-open'></i>My Projects</a></li>
+            <li class="hideOnMobile"><a href="#contact_me"><i class='fas fa-phone-volume'></i>Contact</a></li>
+            <li onclick="showSidebar()" class="menu"><a href="#"><i class="fa-solid fa-bars menubar"></i></a></li>
+        </ul>
+      </ul>
+    </nav>
+    <div class="head" id="home">
+        <div class="bio">
+             <h1 id="text"></h1>
+            <br><br>
+            <p>I'm Sarab Aizoki, a passionate web developer based in Syria. Here, you'll get a glimpse of my journey in the world of web development, where creativity meets functionality.</p>
+            <form action="">
+                <input type="email" placeholder="Enter your Email">
+                <button type="button">Request your website</button>
+            </form>
+        </div>
+        <div class="imgHead"><img src="img/my_pic1.png" alt=""></div>
+    </div>
+</header>
+    <main>
+        <section id="about_me">
+            <div class="about">
+                <div class="img2"><img src="img/about1.png" alt="">
+           </div>
+    <div class="details">
+        <h1>What I do?</h1>
+        <p>I'm a Full Stack Developer who loves turning ideas into interactive, user-friendly web applications. I enjoy blending creativity with clean code to bring projects to life—building solutions that are not only functional but also engaging and intuitive. With a passion for continuous learning and exploring new technologies, I thrive on solving challenges and crafting seamless digital experiences from front-end design to back-end</p>
+        <h1>My Skills</h1>
+        <div class="skills">
+        <div class="skill"><p>100%</p></div>
+        <div class="skill1"><p>70%</p></div>
+        <div class="skill2"><p>80%</p></div>
+        <div class="skill3"><p>30%</p></div>
+        <div class="skill4"><p>50%</p></div>
+        </div>
+        <div class="programs">
+            <div><p>HTML</p></div>
+            <div><p>CSS</p></div>
+            <div><p>JS</p></div>
+            <div><p>Figma</p></div>
+            <div><p>Bootstrap</p></div>
+        </div>
+        </div>
+        </div>
+        </section>
+        <section id="my_projects"> 
+            <h1>My Projects</h1>
+            <div class="projects">
+                <div class="pro1 project1" id="card1" onmouseover="project1()"  onmouseout="noText1()"><img src="img/civil.PNG" alt="" id="img1">
+                    <p id="p1"></p>
+                    <button id="b1">See project</button>
+                </div>
+                <div class="pro1 project2" id="card2" onmouseover="project2()"  onmouseout="noText2()"><img src="img/b4f.JPG" alt="" id="img2">
+                    <p id="p2"></p>
+                    <button id="b2">See project</button>
+                </div>
+                <div class="pro1 project3" id="card3" onmouseover="project3()"  onmouseout="noText3()"><img src="img/sign1.png" alt="" id="img3">
+                    <p id="p3"></p>
+                    <button id="b3">See project</button>
+                </div>
+            </div>
+            
+        </section>
+        <section id="contact_me">
+            <h1 class="h1">Contact me</h1>
+            <div class="about1">
+                <div class="free">
+                    <h2>Do you need your own Website? Let's start on journey of success</h2>
+                    <p>I'm available for freelance work. Drop me a line if you have a project you think I'd be a good fit for. </p>
+                    <div class="ic"><i class='fas fa-location-arrow'></i><p>Syria , Tartous</p></div> <br>
+                    <div class="ic"><i class='fas fa-mail-bulk'></i><p>sarabaizouky11@gmail.com </p></div><br>
+                    <div class="ic"><i class='fas fa-phone-volume'></i><p>+963-997-947-019</p> </div><br><br>
+                    <div class="icons"><i class='fab fa-facebook'></i>
+                    <i class='fab fa-instagram'></i>
+                    <i class='fab fa-linkedin'></i>
+                    <i class='fab fa-github-square'></i>
+                    </div><br><br>
+                </div>
+                <div class="form">
+                    <p>Be free to send me and I will reply in 24 hours</p>
+                    <form action="">
+                        <input type="text" placeholder="Your first name"><br>
+                        <input type="text" placeholder="Your last name"><br>
+                        <input type="email" placeholder="Your email"><br><br>
+                        <label for="service">What do you want?</label><br><br>
+                        <input type="radio" id="design" name="fav_language" value="design">
+                        <label for="design">Design</label>
+                        <input type="radio" id="develope" name="fav_language" value="develope" class="rad">
+                        <label for="develope">Develope</label>
+                        <input type="radio" id="support" name="fav_language" value="support" class="rad">
+                        <label for="support">Support</label><br>
+                        <textarea name="message" id="message" placeholder="Descripe what do you want"></textarea><br>
+                        <button type="submit">Send<i class="fa fa-send"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <!-- <img src="img/logo.png" alt="" class="img"> -->
+            <p>Designed by Sarab</p>
+            <p class="p2">Copyright © 2025</p>
+        </footer>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
